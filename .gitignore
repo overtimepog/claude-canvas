@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.canvas_manifest.json
+.DS_Store
+*.egg-info/
+.env
